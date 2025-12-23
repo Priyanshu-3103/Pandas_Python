@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="PYTHON_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/.venv" />
+    </content>
+    <orderEntry type="jdk" jdkName="Python 3.13 (dataframetut2)" jdkType="Python SDK" />
+    <orderEntry type="sourceFolder" forTests="false" />
+    <orderEntry type="module" module-name="PandasDataframe tut3" />
+    <orderEntry type="module" module-name="PandasconcatDtaframetut4" />
+    <orderEntry type="module" module-name="Pandasseriestut5" />
+    <orderEntry type="module" module-name="Pandas" />
+    <orderEntry type="module" module-name="PandasDataframe" />
+    <orderEntry type="module" module-name="Pandasseriestut6" />
+    <orderEntry type="module" module-name="PandasCategoricalSeried tut7" />
+    <orderEntry type="module" module-name="Emotiondetectionproject" />
+    <orderEntry type="module" module-name="PandasCSV tut8" />
+    <orderEntry type="module" module-name="PandasEXCEL tut9" />
+    <orderEntry type="module" module-name="Pandasindexing tut10" />
+    <orderEntry type="module" module-name="Pandas selectMultipleColoumn tut11" />
+    <orderEntry type="module" module-name="PandasAddColumn tut12" />
+    <orderEntry type="module" module-name="PandasDeleteRowColumn tut13" />
+    <orderEntry type="module" module-name="PandasIteration tut14" />
+    <orderEntry type="module" module-name="PandasSorting tut15" />
+    <orderEntry type="module" module-name="PandasDuplicate tut16" />
+    <orderEntry type="module" module-name="PandasCleanData tut17" />
+    <orderEntry type="module" module-name="PandasStringOperation tut18" />
+    <orderEntry type="module" module-name="PandasDateTime tut19" />
+    <orderEntry type="module" module-name="PandasRemoveWhitespaceCharacter tut20" />
+    <orderEntry type="module" module-name="PandasGroupData tut21" />
+    <orderEntry type="module" module-name="PandasStatisticalFunction tut22" />
+    <orderEntry type="module" module-name="PandasPlotting tut23" />
+  </component>
+</module>

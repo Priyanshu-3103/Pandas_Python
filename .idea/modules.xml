@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../Emotiondetectionproject/.idea/Emotiondetectionproject.iml" filepath="$PROJECT_DIR$/../Emotiondetectionproject/.idea/Emotiondetectionproject.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Pandas/.idea/Pandas.iml" filepath="$PROJECT_DIR$/../Pandas/.idea/Pandas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Pandas selectMultipleColoumn tut11/.idea/Pandas selectMultipleColoumn tut11.iml" filepath="$PROJECT_DIR$/../Pandas selectMultipleColoumn tut11/.idea/Pandas selectMultipleColoumn tut11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasAddColumn tut12/.idea/PandasAddColumn tut12.iml" filepath="$PROJECT_DIR$/../PandasAddColumn tut12/.idea/PandasAddColumn tut12.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasCSV tut8/.idea/PandasCSV tut8.iml" filepath="$PROJECT_DIR$/../PandasCSV tut8/.idea/PandasCSV tut8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasCategoricalSeried tut7/.idea/PandasCategoricalSeried tut7.iml" filepath="$PROJECT_DIR$/../PandasCategoricalSeried tut7/.idea/PandasCategoricalSeried tut7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasCleanData tut17/.idea/PandasCleanData tut17.iml" filepath="$PROJECT_DIR$/../PandasCleanData tut17/.idea/PandasCleanData tut17.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasDataframe1/.idea/PandasDataframe.iml" filepath="$PROJECT_DIR$/../PandasDataframe1/.idea/PandasDataframe.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasDataframe tut3/.idea/PandasDataframe tut3.iml" filepath="$PROJECT_DIR$/../PandasDataframe tut3/.idea/PandasDataframe tut3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasDateTime tut19/.idea/PandasDateTime tut19.iml" filepath="$PROJECT_DIR$/../PandasDateTime tut19/.idea/PandasDateTime tut19.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasDeleteRowColumn tut13/.idea/PandasDeleteRowColumn tut13.iml" filepath="$PROJECT_DIR$/../PandasDeleteRowColumn tut13/.idea/PandasDeleteRowColumn tut13.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasDuplicate tut16/.idea/PandasDuplicate tut16.iml" filepath="$PROJECT_DIR$/../PandasDuplicate tut16/.idea/PandasDuplicate tut16.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasEXCEL tut9/.idea/PandasEXCEL tut9.iml" filepath="$PROJECT_DIR$/../PandasEXCEL tut9/.idea/PandasEXCEL tut9.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasGroupData tut21/.idea/PandasGroupData tut21.iml" filepath="$PROJECT_DIR$/../PandasGroupData tut21/.idea/PandasGroupData tut21.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasIteration tut14/.idea/PandasIteration tut14.iml" filepath="$PROJECT_DIR$/../PandasIteration tut14/.idea/PandasIteration tut14.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasPlotting tut23/.idea/PandasPlotting tut23.iml" filepath="$PROJECT_DIR$/../PandasPlotting tut23/.idea/PandasPlotting tut23.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasRemoveWhitespaceCharacter tut20/.idea/PandasRemoveWhitespaceCharacter tut20.iml" filepath="$PROJECT_DIR$/../PandasRemoveWhitespaceCharacter tut20/.idea/PandasRemoveWhitespaceCharacter tut20.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasSorting tut15/.idea/PandasSorting tut15.iml" filepath="$PROJECT_DIR$/../PandasSorting tut15/.idea/PandasSorting tut15.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasStatisticalFunction tut22/.idea/PandasStatisticalFunction tut22.iml" filepath="$PROJECT_DIR$/../PandasStatisticalFunction tut22/.idea/PandasStatisticalFunction tut22.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasStringOperation tut18/.idea/PandasStringOperation tut18.iml" filepath="$PROJECT_DIR$/../PandasStringOperation tut18/.idea/PandasStringOperation tut18.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../PandasconcatDtaframetut4/.idea/PandasconcatDtaframetut4.iml" filepath="$PROJECT_DIR$/../PandasconcatDtaframetut4/.idea/PandasconcatDtaframetut4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Pandasindexing tut10/.idea/Pandasindexing tut10.iml" filepath="$PROJECT_DIR$/../Pandasindexing tut10/.idea/Pandasindexing tut10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Pandasseriestut5/.idea/Pandasseriestut5.iml" filepath="$PROJECT_DIR$/../Pandasseriestut5/.idea/Pandasseriestut5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../Pandasseriestut6/.idea/Pandasseriestut6.iml" filepath="$PROJECT_DIR$/../Pandasseriestut6/.idea/Pandasseriestut6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/dataframetut2.iml" filepath="$PROJECT_DIR$/.idea/dataframetut2.iml" />
+    </modules>
+  </component>
+</project>
